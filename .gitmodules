@@ -16,3 +16,6 @@
 [submodule "mailparse"]
 	path = mailparse
 	url = https://github.com/nlink-jp/mailparse.git
+[submodule "mcp"]
+	path = mcp
+	url = https://github.com/nlink-jp/mcp.git
