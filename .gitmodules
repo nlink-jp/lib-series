@@ -19,3 +19,6 @@
 [submodule "mcp"]
 	path = mcp
 	url = https://github.com/nlink-jp/mcp.git
+[submodule "mcptool"]
+	path = mcptool
+	url = https://github.com/nlink-jp/mcptool.git
